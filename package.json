@@ -49,7 +49,7 @@
   },
   "devDependencies": {
     "@changesets/changelog-github": "^0.5.1",
-    "@changesets/cli": "^2.29.5",
+    "@changesets/cli": "^2.30.0",
     "@intellectronica/ruler": "^0.2.15"
   }
 }
